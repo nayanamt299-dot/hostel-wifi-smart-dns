@@ -1,0 +1,1 @@
+Run `python -m app.ml.train` from `backend` to create `models/tracker_rf.joblib`. The bundled project does not claim trained model metrics until the command is run. Model output is advisory only.

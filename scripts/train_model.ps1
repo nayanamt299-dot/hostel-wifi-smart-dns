@@ -1,0 +1,1 @@
+Set-Location ../backend; .venv\Scripts\python.exe -m app.ml.train
