@@ -28,6 +28,7 @@ app.add_middleware(
          "http://localhost:5174",
         "http://127.0.0.1:5174",
         "http://10.110.121.5:5174",
+        "https://hostel-wifi-smart-dns.vercel.app/",
     ],
     allow_credentials=True,
     allow_methods=["*"],
